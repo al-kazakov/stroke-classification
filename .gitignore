@@ -1,0 +1,7 @@
+*.csv
+.ipynb_checkpoints/
+.venv/
+__pycache__/
+*.html
+case_*.png
+.env

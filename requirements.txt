@@ -1,0 +1,8 @@
+jupyterlab
+pandas>=2.2,<3
+numpy
+matplotlib
+scikit-learn>=1.8
+threadpoolctl
+fg-data-profiling
+shap>=0.52
